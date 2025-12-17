@@ -50,11 +50,11 @@ async def get_stream_url(query, video=False):
     apis = [
         {
             "url": "https://api.vniox.store/youtube",
-            "key": ""           #ADD YOUR API KEY FIND - @VnioxApiHubBot
+            "key": "VNI0X_jS2HJdoeDAXazVh"           #ADD YOUR API KEY FIND - @VnioxApiHubBot
         },
         {
             "url": "https://api.vniox.store/youtube",
-            "key": ""           #ADD YOUR API KEY FIND - @VnioxApiHubBot
+            "key": "VNI0X_jS2HJdoeDAXazVh"           #ADD YOUR API KEY FIND - @VnioxApiHubBot
         }
     ]
 
